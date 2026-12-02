@@ -15,13 +15,6 @@ I am a Finance & FinTech double major, I am interested in investments and financ
 
 <!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
 
-| Skill | My level (1–5) |
-| --- | --- |
-| Excel | 3 |
-| Python | 3 |
-| Data visualization | 3 |
-| Machine learning | 3 |
-| Presenting to a team | 3 |
 
 ## My projects
 
