@@ -1,0 +1,892 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ali Al Mawali - Finance and FinTech student at the University of Delaware, interested in financial analysis, business analytics, and data-driven decision making.">
+    <title>Ali Al Mawali | Portfolio</title>
+
+    <style>
+        :root {
+            --bg: #f7f8fa;
+            --white: #ffffff;
+            --navy: #172b45;
+            --blue: #52769b;
+            --text: #293747;
+            --muted: #748091;
+            --border: #e5e9ef;
+            --tag: #edf2f7;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                         Roboto, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .container {
+            width: min(1050px, 88%);
+            margin: auto;
+        }
+
+        /* Navigation */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 0;
+        }
+
+        .logo {
+            color: var(--navy);
+            font-size: 19px;
+            font-weight: 750;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .nav-links a:hover {
+            color: var(--blue);
+        }
+
+        /* Hero */
+
+        .hero {
+            padding: 95px 0 105px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 55px;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .eyebrow {
+            color: var(--blue);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 17px;
+        }
+
+        h1 {
+            color: var(--navy);
+            font-size: clamp(42px, 6vw, 65px);
+            line-height: 1.12;
+            letter-spacing: -2.5px;
+            margin-bottom: 20px;
+        }
+
+        .headline {
+            color: var(--blue);
+            font-size: 19px;
+            font-weight: 550;
+            margin-bottom: 17px;
+        }
+
+        .hero-description {
+            color: var(--muted);
+            max-width: 550px;
+            font-size: 15px;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 11px 22px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 650;
+            transition: 0.2s;
+        }
+
+        .btn-primary {
+            background: var(--navy);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--blue);
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 1px solid var(--border);
+            color: var(--navy);
+            background: white;
+        }
+
+        .btn-outline:hover {
+            border-color: var(--blue);
+        }
+
+        .profile-image {
+            width: 265px;
+            height: 315px;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 12px;
+            border: 7px solid white;
+            box-shadow: 0 15px 40px rgba(23, 43, 69, 0.10);
+            flex-shrink: 0;
+        }
+
+        /* General sections */
+
+        section {
+            padding: 75px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .section-label {
+            color: var(--blue);
+            font-size: 11px;
+            font-weight: 750;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+
+        h2 {
+            color: var(--navy);
+            font-size: 30px;
+            letter-spacing: -0.8px;
+            margin-bottom: 30px;
+        }
+
+        /* About */
+
+        .about-text {
+            max-width: 780px;
+            color: var(--muted);
+            font-size: 16px;
+        }
+
+        /* Experience */
+
+        .experience-item {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 27px 30px;
+            margin-bottom: 17px;
+        }
+
+        .experience-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .experience-item h3 {
+            color: var(--navy);
+            font-size: 18px;
+        }
+
+        .role {
+            color: var(--blue);
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .date {
+            color: var(--muted);
+            font-size: 12px;
+            white-space: nowrap;
+        }
+
+        .location {
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .experience-item ul {
+            padding-left: 19px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .experience-item li {
+            padding: 3px 0;
+        }
+
+        /* Education */
+
+        .education-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 30px;
+        }
+
+        .education-card h3 {
+            font-size: 20px;
+            color: var(--navy);
+        }
+
+        .education-card .school {
+            color: var(--blue);
+            font-size: 14px;
+            margin: 4px 0 15px;
+        }
+
+        .education-details {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 17px;
+            margin-top: 20px;
+        }
+
+        .education-detail {
+            background: var(--bg);
+            border-radius: 7px;
+            padding: 15px;
+        }
+
+        .education-detail strong {
+            display: block;
+            color: var(--navy);
+            font-size: 12px;
+            margin-bottom: 5px;
+        }
+
+        .education-detail span {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        /* Skills */
+
+        .skills-group {
+            margin-bottom: 25px;
+        }
+
+        .skills-group h3 {
+            color: var(--navy);
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag {
+            background: var(--tag);
+            border: 1px solid #e2e9f0;
+            color: #425a72;
+            padding: 7px 15px;
+            border-radius: 5px;
+            font-size: 13px;
+            font-weight: 550;
+        }
+
+        /* Projects */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .project-card {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 175px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 25px;
+            transition: 0.25s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--blue);
+            box-shadow: 0 12px 25px rgba(23, 43, 69, 0.07);
+        }
+
+        .project-number {
+            color: var(--blue);
+            font-size: 11px;
+            font-weight: 750;
+            letter-spacing: 1.5px;
+            margin-bottom: 15px;
+        }
+
+        .project-card h3 {
+            color: var(--navy);
+            font-size: 19px;
+            margin-bottom: 8px;
+        }
+
+        .project-card p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .project-link {
+            color: var(--blue);
+            font-size: 13px;
+            font-weight: 700;
+            margin-top: 20px;
+        }
+
+        /* Contact */
+
+        .contact-section {
+            text-align: center;
+            padding: 85px 0;
+        }
+
+        .contact-section h2 {
+            margin-bottom: 12px;
+        }
+
+        .contact-section p {
+            color: var(--muted);
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        .linkedin-link {
+            display: inline-block;
+            background: var(--navy);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 650;
+            transition: 0.2s;
+        }
+
+        .linkedin-link:hover {
+            background: var(--blue);
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            text-align: center;
+            padding: 22px;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        /* Responsive */
+
+        @media (max-width: 700px) {
+            .nav-links {
+                gap: 13px;
+                font-size: 11px;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                align-items: flex-start;
+                padding: 55px 0 70px;
+                gap: 35px;
+            }
+
+            .profile-image {
+                width: 190px;
+                height: 220px;
+            }
+
+            h1 {
+                font-size: 44px;
+            }
+
+            .headline {
+                font-size: 16px;
+            }
+
+            section {
+                padding: 55px 0;
+            }
+
+            .experience-top {
+                flex-direction: column;
+                gap: 5px;
+            }
+
+            .education-details {
+                grid-template-columns: 1fr;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .nav-links {
+                gap: 9px;
+                font-size: 10px;
+            }
+
+            .logo {
+                font-size: 16px;
+            }
+
+            h1 {
+                font-size: 38px;
+            }
+
+            .container {
+                width: 90%;
+            }
+
+            .experience-item,
+            .education-card {
+                padding: 21px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+
+    <header class="container">
+        <nav>
+            <a href="#" class="logo">Ali Al Mawali.</a>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+
+        <div class="container">
+            <div class="hero">
+
+                <div class="hero-content">
+                    <p class="eyebrow">Finance & FinTech Student</p>
+
+                    <h1>Ali Al Mawali</h1>
+
+                    <p class="headline">
+                        Finance, Business Analytics & Data-Driven Decision Making
+                    </p>
+
+                    <p class="hero-description">
+                        Finance and FinTech student at the University of Delaware
+                        with experience in financial analysis, valuation, and
+                        business operations. Interested in using data and
+                        analytical tools to support informed business decisions.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            View My Projects
+                        </a>
+
+                        <a href="#contact" class="btn btn-outline">
+                            Connect With Me
+                        </a>
+                    </div>
+                </div>
+
+                <img
+                    src="https://github.com/user-attachments/assets/3137efd0-bb48-4675-a73d-35034ff18614"
+                    alt="Ali Al Mawali"
+                    class="profile-image"
+                >
+
+            </div>
+        </div>
+
+        <!-- About Me -->
+
+        <section id="about">
+            <div class="container">
+                <p class="section-label">Introduction</p>
+                <h2>About Me</h2>
+
+                <p class="about-text">
+                    I am a Finance and FinTech student at the University of
+                    Delaware with experience in transaction advisory, financial
+                    modeling, and financial operations. Through my internships
+                    and leadership experiences, I have developed an interest
+                    in financial analysis, business analytics, and using
+                    data to evaluate opportunities and support business
+                    decisions. I enjoy working with financial information,
+                    analytical tools, and problem-solving.
+                </p>
+            </div>
+        </section>
+
+        <!-- Experience -->
+
+        <section id="experience">
+            <div class="container">
+                <p class="section-label">Professional Background</p>
+                <h2>Experience</h2>
+
+                <div class="experience-item">
+                    <div class="experience-top">
+                        <div>
+                            <h3>OQ RPI</h3>
+                            <p class="role">Finance Intern</p>
+                            <p class="location">Muscat, Oman</p>
+                        </div>
+
+                        <span class="date">Jun 2026 – Aug 2026</span>
+                    </div>
+
+                    <ul>
+                        <li>
+                            Applied accounting principles through debit and
+                            credit entries, accounts payable, and general
+                            ledger processes in SAP.
+                        </li>
+                        <li>
+                            Gained exposure to cash management, corporate
+                            financial risk, and financial operations through
+                            a refinery site visit.
+                        </li>
+                        <li>
+                            Used Microsoft Power Platform for service
+                            management and automation dashboards supporting
+                            financial workflows.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-top">
+                        <div>
+                            <h3>Grant Thornton</h3>
+                            <p class="role">Transaction Advisory Intern</p>
+                            <p class="location">Muscat, Oman</p>
+                        </div>
+
+                        <span class="date">Dec 2024 – Jan 2025</span>
+                    </div>
+
+                    <ul>
+                        <li>
+                            Supported DCF valuation analyses using forecast
+                            financial statements, valuation assumptions,
+                            and financial models in Excel.
+                        </li>
+                        <li>
+                            Analyzed valuation scenarios and conducted
+                            relative valuation, comparable company analysis,
+                            and competitor analysis.
+                        </li>
+                        <li>
+                            Conducted market research and sizing to evaluate
+                            industry trends, growth opportunities, and
+                            competitive positioning.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-top">
+                        <div>
+                            <h3>English Language Institute – University of Delaware</h3>
+                            <p class="role">STEM/ESAM Student Representative</p>
+                            <p class="location">Newark, Delaware</p>
+                        </div>
+
+                        <span class="date">Oct 2023 – May 2026</span>
+                    </div>
+
+                    <ul>
+                        <li>
+                            Assisted 30+ incoming Omani students with
+                            university applications, requirements, and
+                            resources.
+                        </li>
+                        <li>
+                            Supported students with academic and career
+                            questions and connected them with relevant
+                            university resources.
+                        </li>
+                        <li>
+                            Helped students explore campus organizations,
+                            extracurricular activities, and opportunities.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-top">
+                        <div>
+                            <h3>Omani Student Association – University of Delaware</h3>
+                            <p class="role">Treasurer</p>
+                            <p class="location">Newark, Delaware</p>
+                        </div>
+
+                        <span class="date">Aug 2024 – May 2025</span>
+                    </div>
+
+                    <ul>
+                        <li>
+                            Managed approximately $1,800 in association funds,
+                            maintaining ledgers and processing reimbursements
+                            and payables.
+                        </li>
+                        <li>
+                            Maintained financial records and supporting
+                            documentation for accurate financial reporting.
+                        </li>
+                        <li>
+                            Evaluated expenses and resource allocation across
+                            association events and trips to support effective
+                            budget management.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-top">
+                        <div>
+                            <h3>University of Delaware</h3>
+                            <p class="role">Peer Mentor</p>
+                            <p class="location">Newark, Delaware</p>
+                        </div>
+
+                        <span class="date">Jan 2024 – May 2024</span>
+                    </div>
+
+                    <ul>
+                        <li>
+                            Mentored 30 students on course selection,
+                            degree requirements, and academic resources.
+                        </li>
+                        <li>
+                            Provided individualized guidance to help students
+                            navigate academic challenges and make informed
+                            decisions.
+                        </li>
+                        <li>
+                            Completed training in diversity, equity, and
+                            inclusion practices.
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Education -->
+
+        <section id="education">
+            <div class="container">
+                <p class="section-label">Academic Background</p>
+                <h2>Education</h2>
+
+                <div class="education-card">
+                    <div class="experience-top">
+                        <div>
+                            <h3>University of Delaware</h3>
+                            <p class="school">
+                                Lerner College of Business and Economics
+                            </p>
+                        </div>
+
+                        <span class="date">Expected May 2027</span>
+                    </div>
+
+                    <p>
+                        Bachelor of Science
+                    </p>
+
+                    <p class="role">
+                        Majors: Finance & FinTech
+                    </p>
+
+                    <div class="education-details">
+                        <div class="education-detail">
+                            <strong>GPA</strong>
+                            <span>3.59 / 4.00</span>
+                        </div>
+
+                        <div class="education-detail">
+                            <strong>Awards</strong>
+                            <span>
+                                Scholastic Junior Award in FinTech;
+                                Dean's List (5 semesters)
+                            </span>
+                        </div>
+
+                        <div class="education-detail">
+                            <strong>Relevant Coursework</strong>
+                            <span>
+                                Investments, Financial Management,
+                                International Finance, Valuation,
+                                Accounting, Business Analytics
+                            </span>
+                        </div>
+
+                        <div class="education-detail">
+                            <strong>Location</strong>
+                            <span>Newark, Delaware</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+
+        <section id="skills">
+            <div class="container">
+                <p class="section-label">What I Work With</p>
+                <h2>Skills</h2>
+
+                <div class="skills-group">
+                    <h3>Financial Skills</h3>
+                    <div class="tags">
+                        <span class="tag">DCF Valuation</span>
+                        <span class="tag">Financial Modeling</span>
+                        <span class="tag">Financial Analysis</span>
+                        <span class="tag">Financial Reporting</span>
+                        <span class="tag">Cash Management</span>
+                        <span class="tag">Market Research</span>
+                    </div>
+                </div>
+
+                <div class="skills-group">
+                    <h3>Technical Skills</h3>
+                    <div class="tags">
+                        <span class="tag">Microsoft Excel</span>
+                        <span class="tag">SAP</span>
+                        <span class="tag">Microsoft Power Platform</span>
+                        <span class="tag">Tableau</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">R</span>
+                        <span class="tag">JMP</span>
+                    </div>
+                </div>
+
+                <div class="skills-group">
+                    <h3>Languages</h3>
+                    <div class="tags">
+                        <span class="tag">Arabic</span>
+                        <span class="tag">English</span>
+                        <span class="tag">Swahili</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Projects -->
+
+        <section id="projects">
+            <div class="container">
+                <p class="section-label">My Work</p>
+                <h2>My Projects</h2>
+
+                <div class="projects-grid">
+
+                    <a href="projects/project-1.html" class="project-card">
+                        <div>
+                            <p class="project-number">PROJECT 01</p>
+                            <h3>My First Project</h3>
+                        </div>
+
+                        <span class="project-link">
+                            View Project →
+                        </span>
+                    </a>
+
+                    <a href="projects/project-2.html" class="project-card">
+                        <div>
+                            <p class="project-number">PROJECT 02</p>
+                            <h3>My Second Project</h3>
+                        </div>
+
+                        <span class="project-link">
+                            View Project →
+                        </span>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <p class="section-label">Get In Touch</p>
+                <h2>Let's Connect</h2>
+
+                <p>
+                    Feel free to connect with me professionally on LinkedIn.
+                </p>
+
+                <a
+                    href="https://www.linkedin.com/in/alimawali/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="linkedin-link"
+                >
+                    Connect on LinkedIn →
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 Ali Al Mawali. All rights reserved.
+    </footer>
+
+</body>
+</html>
